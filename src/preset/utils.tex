@@ -1,0 +1,47 @@
+% ==========================================================
+% 便利な自作コマンド
+
+% 証明の終わりに付ける四角(□)
+\def\qed{\hfill $\Box$}
+
+% 年度の計算
+\newcount\fyear
+\newcommand{\fiscalyear}{
+  \fyear=\number\year
+  \ifthenelse{\number\month < 4}{
+    \advance\fyear -1
+    \the\fyear
+  }{
+    \number\year
+  }
+}
+% ==========================================================
+% 新規コマンド
+% ==========================================================
+% 空白ページの挿入
+\newcommand{\whitepage}{
+  \clearpage
+  \thispagestyle{empty}
+  \mbox{} % To avoid empty contents
+  \clearpage
+}
+% ----------------------------------------------------------
+% 目次ページの挿入
+\newcommand{\tocpage}{
+  \clearpage
+  \setcounter{page}{1}
+   \pagestyle{plain}
+  \tableofcontents 
+  \clearpage
+}
+% ----------------------------------------------------------
+
+% ==========================================================
+% コマンドの再定義
+\renewcommand{\proofname}{\textgt{証明}}
+\renewcommand{\theenumi}{\arabic{enumi}}
+\renewcommand{\labelenumi}{(\theenumi)}
+\renewcommand{\tablename}{表}
+\renewcommand{\figurename}{図}
+\renewcommand{\contentsname}{目次}
+\renewcommand{\refname}{参考文献}

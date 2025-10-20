@@ -1,0 +1,146 @@
+{
+	"One Equation": {
+		"prefix": "eq1",
+		"body": [
+			"\\begin{equation*}",
+			"  ${1}",
+			"\\end{equation*}"
+		],
+		"description": "1行数式の挿入"	
+	},
+	"One Equation with Label": {
+		"prefix": "eq1-label",
+		"body": [
+			"\\begin{equation}",
+			"  ${1}",
+			"  \\label{eq_${2}}",
+			"\\end{equation}"
+		],
+		"description": "ラベル付き1行数式の挿入"	
+	},
+	"Equations": {
+		"prefix": "eqs",
+		"body": [
+			"\\begin{align*}",
+			"  ${1}",
+			"\\end{align*}"
+		],
+		"description": "複数行数式の挿入"
+	},
+	"Equations with Label": {
+		"prefix": "eqs-label",
+		"body": [
+			"\\begin{align}",
+			"  ${1}",
+			"  \\label{eq_${2}}",
+			"\\end{align}"
+		],
+		"description": "ラベル付き複数行数式の挿入"
+	},
+	"Input Figure and Caption": {
+		"prefix": "figure",
+		"body": [
+			"\\begin{figure}[${1:H}]",
+			"  \\centering",
+			"  \\includegraphics[keepaspectratio, scale=${2:1.0}]{assets/${3}}",
+			"  \\caption{${4}} \\label{fig_${5}}",
+			"\\end{figure}"
+		],
+		"description": "見出しが後の図式の挿入"
+	},
+	"Input Tikz Figure and Caption": {
+		"prefix": "figure-tikz",
+		"body": [
+			"\\begin{figure}[${1:H}]",
+			"  \\centering",
+			"  \\input{assets/tikz/${2}}",
+			"  \\caption{${3}} \\label{fig_${4}}",
+			"\\end{figure}"
+		],
+		"description": "見出しが後のTikz図式の挿入"
+	},
+	"Input Caption and Figure": {
+		"prefix": "figure-caption-first",
+		"body": [
+			"\\begin{figure}[${1:H}]",
+			"  \\centering",
+			"  \\caption{${2}} \\label{fig_${3}}",
+			"  \\includegraphics[keepaspectratio, scale=${4:1.0}]{assets/${5}}",
+			"\\end{figure}"
+		],
+		"description": "見出しが先の図式の挿入"
+	},
+	"Input Tikz Caption and Figure": {
+		"prefix": "figure-tikz-caption-first",
+		"body": [
+			"\\begin{figure}[${1:H}]",
+			"  \\centering",
+			"  \\caption{${2}} \\label{fig_${3}}",
+			"  \\input{assets/tikz/${4}}",
+			"\\end{figure}"
+		],
+		"description": "見出しが先のTikz図式の挿入"
+	},
+	"Input Table and Caption": {
+		"prefix": "table",
+		"body": [
+			"\\begin{table}[${1:H}]",
+			"  \\centering",
+			"  \\begin{tabular}{${2:l|c|r}}",
+			"    ${3}",
+			"  \\end{tabular}",
+			"  \\caption{${4}} \\label{tbl_${5}}",
+			"\\end{table}"
+		],
+		"description": "見出しが後の表の挿入"
+	},
+	"Input Caption and Table": {
+		"prefix": "table-caption-first",
+		"body": [
+			"\\begin{table}[${1:H}]",
+			"  \\centering",
+			"  \\caption{${2}} \\label{tbl_${3}}",
+			"  \\begin{tabular}{${4:l|c|r}}",
+			"    ${5}",
+			"  \\end{tabular}",
+			"\\end{table}"
+		],
+		"description": "見出しが先の図式の挿入"
+	},
+	"Column Labeled Matrix": {
+		"prefix": "labeled-matrix-column",
+		"body": [
+			"\\bordermatrix{",
+			"  & 1  & 2  & 3  & 4  \\cr",
+			"  & 11 & 12 & 13 & 14 \\cr",
+			"  & 21 & 22 & 23 & 24 \\cr",
+			"  & 31 & 32 & 33 & 34 \\cr",
+			"}"
+		],
+		"description": "列番号付き行列"
+	},
+	"Row Labeled Matrix": {
+		"prefix": "labeled-matrix-row",
+		"body": [
+			"\\bordermatrix{",
+			"    &    &    &    &    \\cr",
+			"  1 & 11 & 12 & 13 & 14 \\cr",
+			"  2 & 21 & 22 & 23 & 24 \\cr",
+			"  3 & 31 & 32 & 33 & 34 \\cr",
+			"}"
+		],
+		"description": "行番号付き行列"
+	},
+	"Labeled Matrix": {
+		"prefix": "labeled-matrix-complete",
+		"body": [
+			"\\bordermatrix{",
+			"    & 1  & 2  & 3  & 4  \\cr",
+			"  a & a1 & a2 & a3 & a4 \\cr",
+			"  b & b1 & b2 & b3 & b4 \\cr",
+			"  c & c1 & c2 & c3 & c4 \\cr",
+			"}"
+		],
+		"description": "番号付き行列"
+	}
+}

@@ -1,0 +1,48 @@
+\section*{序論}
+
+1948年に，C.E. Shannonの論文``A mathematical theory of communications''によって，
+情報理論の礎が築かれて以来，その発展と相俟って誤り訂正符号の理論が進歩してきた．
+
+こんな感じで概要を書いていきます．
+日本語論文の場合，句点は全角コンマ(，)，読点は全角ピリオド(．)を使うようです．
+半角のコンマ，ピリオドを使用すると，それらの直後に数式が入った場合，
+
+[半角]あいうえお, $x = 1$. かきくけこ. $y = 1$.
+
+[全角]あいうえお，$x = 1$．かきくけこ．$y = 1$．
+
+このように，半角の方は句読点と数式の距離がかなり詰まってしまいます．
+
+段落を変えるときは「$\backslash$par」を利用するのも良いですが，ソースコードの見やすさを
+意識するなら，空行を入れた方が良いかもしれません．
+
+このように，上の空行により，この行は段落が変わり，文頭に空白が設けられています．
+段落を変えた時に空白を入れたくない場合は「$\backslash$noindent」コマンドを使用します．
+
+\noindent
+「$\backslash$noindent」コマンドにより，この行は上に空行があるにも関わらず，空白なしで
+行が始まっています．
+
+% また，文中の太字は「$\backslash$bf」を用いた{\bf 太字}ではなく，
+% 「$\backslash$textbf」を用いた\textbf{太字}で書くことが推奨されています．
+% (VSCodeでソースコードを見たとき，$\backslash$bfでは太字になったことがわかりませんが，
+% $\backslash$textbfを用いると，ソースコードも太字で表示してくれます．)
+
+% 同様に，斜体も「$\backslash$it」ではなく「$\backslash$textit」を利用しましょう．
+
+文中の文字の強調には$\backslash$emphコマンドを使いましょう．
+日本語であれば\emph{太字}に，英語であれば\emph{italic}に変換してくれます．
+英語で太字にしたい場合は明示的に$\backslash$textbfコマンドを用いて\textbf{bold}にしましょう．
+
+$A$ と $B$ が同値であることを式で表す際は
+$A \Longleftrightarrow B$ ($\backslash$Longleftrightarrow)ではなく，
+$A \iff B$ ($\backslash$iff)を使いましょう．
+
+できるだけ表記がわからない数式は調べるか，先輩に尋ねましょう．
+特に $q$-類似で使用する $q$-二項係数など，
+行列などを用いて表記しないように気を付けてください．
+preset に $\backslash$bbinom というコマンドを用意しています．
+\begin{equation*}
+  \bbinom{n}{k}_{q} \coloneqq \prod_{i=0}^{k-1} \frac{q^{n} - q^{i}}{q^{k} - q^{i}}
+  \neq \begin{bmatrix} n \\ k \end{bmatrix}_{q}
+\end{equation*}

@@ -1,0 +1,15 @@
+[submodule "src/sections/matroid-theory-template"]
+	path = src/sections/matroid-theory-template
+	url = https://github.com/shiromoL301/matroid-theory-template.git
+[submodule "src/sections/coding-theory-template"]
+	path = src/sections/coding-theory-template
+	url = https://github.com/shiromoL301/coding-theory-template.git
+[submodule "src/sections/algebra-template"]
+	path = src/sections/algebra-template
+	url = https://github.com/shiromoL301/algebra-template.git
+[submodule "src/sections/almost-affine-codes-template"]
+	path = src/sections/almost-affine-codes-template
+	url = https://github.com/shiromoL301/almost-affine-codes-template.git
+[submodule "src/sections/secret-sharing-template"]
+	path = src/sections/secret-sharing-template
+	url = https://github.com/shiromoL301/secret-sharing-template.git

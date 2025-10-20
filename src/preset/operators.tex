@@ -1,0 +1,70 @@
+% 年度の計算
+
+% ====== 行列 ======
+% 丸括弧()のインライン行列
+\newenvironment{smallpmatrix}
+  {\left(\begin{smallmatrix}}
+  {\end{smallmatrix}\right)}
+% 角括弧[]のインライン行列
+\newenvironment{smallbmatrix}
+  {\left[\begin{smallmatrix}}
+  {\end{smallmatrix}\right]}
+
+% 下向きの∈記号(写像の定義用)
+\newcommand{\vin}{\rotatebox{90}{$\in$}}
+% 内包表記をする際の大きい縦棒|
+\newcommand{\relmiddle}[1]{\mathrel{}\middle#1\mathrel{}}
+\newcommand{\bigmid}{\relmiddle|}
+
+% q-二項係数などを書くときに使用。b は bracket の頭文字。
+\newcommand{\bbinom}[2]{\genfrac{[}{]}{0pt}{}{#1}{#2}}
+
+% 定義の両向き矢印
+\newcommand{\defarrow}{\overset{\mbox{\footnotesize def}}{\Longleftrightarrow}}
+
+% ====== 集合論 ======
+% 恒等写像 (identity) id
+\DeclareMathOperator{\id}{id}
+% 包含写像 (inclusion) inc
+\DeclareMathOperator{\inc}{inc}
+% 制限写像 (restriction) res
+\DeclareMathOperator{\res}{res}
+
+% ====== 圏論 ======
+% AからBへの射全体の集合 Hom(A,B)
+\DeclareMathOperator{\Hom}{Hom}
+% 圏の射
+\DeclareMathOperator{\Mor}{Mor}
+% 圏の対象
+\DeclareMathOperator{\Ob}{Ob}
+% 一元集合の元 pt
+\DeclareMathOperator{\pt}{pt}
+
+% ====== 線形代数 ======
+% 行列の列空間 (column space) col
+\DeclareMathOperator{\col}{col}
+% 行列のトレース (trace) Tr
+\DeclareMathOperator{\Tr}{Tr}
+
+% ====== 代数学 ======
+% 写像の像 (image) Im
+\renewcommand{\Im}{\operatorname{Im}}
+% 写像の核 (kernel) Ker
+\DeclareMathOperator{\Ker}{Ker}
+% 行列空間 (matrix space) Mat
+\DeclareMathOperator{\Mat}{Mat}
+% 階数関数 (rank function) rank
+\DeclareMathOperator{\rank}{rank}
+% 階数関数 (rank function) rk
+\DeclareMathOperator{\rk}{rk}
+
+% ===== 符号理論 =====
+% 符号語の台 (support) supp
+\DeclareMathOperator{\supp}{supp}
+% 符号の台 (support) Supp
+\DeclareMathOperator{\Supp}{Supp}
+% 符号語の重み (weight) wt
+\DeclareMathOperator{\wt}{wt}
+% 符号語間の距離 (distance) dH
+\DeclareMathOperator{\dH}{d_{H}}
+
